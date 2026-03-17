@@ -1,0 +1,186 @@
+/* Body and header */
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  background: #ffffff;
+  color: #333;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+header {
+  background: #43505f;
+  color: white;
+  padding: 50px 20px 40px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.6rem;
+  font-weight: 700;
+}
+
+header p {
+  margin: 5px 0;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+/* Contact Buttons */
+.contact-buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.contact-buttons a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #4d555b;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.contact-buttons a[href*="linkedin"] { background: #686b6c; }
+.contact-buttons a[href$=".pdf"] { background: #1c1c1c; }
+
+.contact-buttons a:hover { transform: translateY(-3px) scale(1.03); opacity: 0.9; }
+
+/* Sidebar nav */
+.container { display: flex; padding: 30px 20px; max-width: 1200px; margin: 0 auto; }
+nav {
+  position: sticky;
+  top: 20px;
+  min-width: 200px;
+  margin-right: 30px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  height: fit-content;
+}
+nav a {
+  display: block;
+  margin-bottom: 15px;
+  color: #9e9f9f;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+nav a:hover, nav a.active { color: #6b6c6d; }
+
+/* Main content */
+.main-content { flex: 1; }
+h2 {
+  color: #545555;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #5a5b5d;
+  display: inline-block;
+  padding-bottom: 5px;
+  font-weight: 700;
+  font-size: 1.6rem;
+}
+
+/* Card style */
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 25px;
+  margin: 30px 0;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+
+/* Skills */
+.skills span {
+  display: inline-block;
+  background: #e0f0ff;
+  color: #777879;
+  padding: 6px 12px;
+  border-radius: 6px;
+  margin: 5px 5px 0 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Tabs */
+.tabs { display: flex; gap: 10px; margin-bottom: 20px; }
+.tab {
+  padding: 10px 20px;
+  border: 1px solid #7f8183;
+  border-bottom: none;
+  border-radius: 5px 5px 0 0;
+  background: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.tab.active { background: #949494; color: #fff; }
+
+/* Tab content */
+.tab-content { display: none; margin-top: 10px; }
+.tab-content.active { display: block; }
+
+.tab-content .project-card,
+.tab-content .experience {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.tab-content .project-card.visible,
+.tab-content .experience.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Project cards */0
+.project-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+  background: #f9f9f9;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+/* Experience hover */
+.experience:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #f1f1f1;
+  margin-top: 40px;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media(max-width:900px){
+  .container { flex-direction: column; }
+  nav { position: relative; margin-bottom: 20px; }
+  .card { margin: 20px 10px; padding: 20px; }
+}
